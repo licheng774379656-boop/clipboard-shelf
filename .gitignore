@@ -1,0 +1,5 @@
+.DS_Store
+/.build/
+/outputs/
+ClipboardShelfData/
+/main.plist
